@@ -10,3 +10,4 @@ transient.
 
     elements/index.rst
     pathlines.rst
+    loading_efficiency.ipynb
